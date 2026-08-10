@@ -1,0 +1,313 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8fc;
+    color: #333;
+}
+
+
+/* Header */
+
+header {
+    background-color: #1769aa;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+
+/* Navigation */
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* Sections */
+
+section {
+    padding: 60px 10%;
+    margin: 20px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #1769aa;
+    margin-bottom: 20px;
+}
+
+
+/* Home */
+
+/* Home */
+
+#home {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #eaf6ff, #ffffff);
+}
+
+.home-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.welcome {
+    color: #1769aa;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+#home h2 {
+    font-size: 45px;
+    margin: 15px 0;
+    color: #333;
+}
+
+#home h2 span {
+    color: #1769aa;
+}
+
+#home h3 {
+    font-size: 22px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.intro {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #555;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+.home-buttons {
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #1769aa;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    margin: 5px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #0d4f82;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #1769aa;
+    border: 2px solid #1769aa;
+}
+
+.btn-outline:hover {
+    background-color: #1769aa;
+    color: white;
+}
+
+
+/* Button */
+
+button {
+    background-color: #1769aa;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0d4f82;
+}
+
+
+/* Skills */
+
+#skills ul {
+    list-style: none;
+}
+
+#skills li {
+    display: inline-block;
+    background-color: #e3f2fd;
+    color: #1769aa;
+    padding: 10px 18px;
+    margin: 8px;
+    border-radius: 20px;
+}
+
+
+/* Project */
+
+.project {
+    border-left: 5px solid #1769aa;
+    padding: 20px;
+    background-color: #f5f8fc;
+}
+
+.project h3 {
+    margin-bottom: 10px;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #1769aa;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    #home h2 {
+        font-size: 30px;
+    }
+
+    section {
+        margin: 10px;
+        padding: 40px 20px;
+    }
+}
+/* About Me */
+
+#about p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    color: #555;
+}
+/* Skills */
+
+.skills-intro {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.skill-card {
+    background-color: #f5f8fc;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #e0e8ef;
+    transition: 0.3s;
+    min-width: 0;
+}
+
+.skill-card h3 {
+    color: #1769aa;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: #666;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Contact */
+
+.contact-intro {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.contact-card {
+    background-color: #f5f8fc;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e0e8ef;
+}
+
+.contact-card h3 {
+    color: #1769aa;
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    color: #555;
+}
+
+
+/* Mobile Contact */
+
+@media (max-width: 768px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+.contact-card a {
+    color: #1769aa;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
